@@ -1,0 +1,16 @@
+# Tema warna prototipe: merah muda lembut, biru muda, dan putih
+[theme]
+primaryColor = "#e98aa9"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#e8f4fe"
+textColor = "#2f3b52"
+
+# hanya dapat dibuka dari komputer yang sama
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"

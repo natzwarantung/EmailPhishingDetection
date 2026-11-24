@@ -1,0 +1,37 @@
+{
+  "Phishing (berlabel)": {
+    "Phishing (berlabel)": 1.0,
+    "Legitimate (berlabel)": 0.5306,
+    "ietf (unlabeled)": 0.4076,
+    "phishing_pot (unlabeled)": 0.6349,
+    "scamwarners (unlabeled)": 0.7823
+  },
+  "Legitimate (berlabel)": {
+    "Phishing (berlabel)": 0.5306,
+    "Legitimate (berlabel)": 1.0,
+    "ietf (unlabeled)": 0.6562,
+    "phishing_pot (unlabeled)": 0.7772,
+    "scamwarners (unlabeled)": 0.6966
+  },
+  "ietf (unlabeled)": {
+    "Phishing (berlabel)": 0.4076,
+    "Legitimate (berlabel)": 0.6562,
+    "ietf (unlabeled)": 1.0,
+    "phishing_pot (unlabeled)": 0.5856,
+    "scamwarners (unlabeled)": 0.5247
+  },
+  "phishing_pot (unlabeled)": {
+    "Phishing (berlabel)": 0.6349,
+    "Legitimate (berlabel)": 0.7772,
+    "ietf (unlabeled)": 0.5856,
+    "phishing_pot (unlabeled)": 1.0,
+    "scamwarners (unlabeled)": 0.7468
+  },
+  "scamwarners (unlabeled)": {
+    "Phishing (berlabel)": 0.7823,
+    "Legitimate (berlabel)": 0.6966,
+    "ietf (unlabeled)": 0.5247,
+    "phishing_pot (unlabeled)": 0.7468,
+    "scamwarners (unlabeled)": 1.0
+  }
+}

@@ -1,0 +1,91 @@
+seed,porsi,skenario,sumber,n,metrik,nilai
+42,0.01,Baseline,ietf,350,FPR,0.005714285714285714
+42,0.01,Baseline,phishing_pot,347,recall phishing,0.4812680115273775
+42,0.01,Baseline,scamwarners,42,recall phishing,0.6428571428571429
+42,0.01,TT-scraped,ietf,350,FPR,0.008571428571428572
+42,0.01,TT-scraped,phishing_pot,347,recall phishing,0.5936599423631124
+42,0.01,TT-scraped,scamwarners,42,recall phishing,0.7619047619047619
+42,0.02,Baseline,ietf,350,FPR,0.005714285714285714
+42,0.02,Baseline,phishing_pot,347,recall phishing,0.40634005763688763
+42,0.02,Baseline,scamwarners,42,recall phishing,0.6428571428571429
+42,0.02,TT-scraped,ietf,350,FPR,0.008571428571428572
+42,0.02,TT-scraped,phishing_pot,347,recall phishing,0.6714697406340058
+42,0.02,TT-scraped,scamwarners,42,recall phishing,0.9047619047619048
+42,0.05,Baseline,ietf,350,FPR,0.005714285714285714
+42,0.05,Baseline,phishing_pot,347,recall phishing,0.5331412103746398
+42,0.05,Baseline,scamwarners,42,recall phishing,0.6904761904761905
+42,0.05,TT-scraped,ietf,350,FPR,0.002857142857142857
+42,0.05,TT-scraped,phishing_pot,347,recall phishing,0.5677233429394812
+42,0.05,TT-scraped,scamwarners,42,recall phishing,0.7142857142857143
+42,0.05,TT-indomain,ietf,350,FPR,0.002857142857142857
+42,0.05,TT-indomain,phishing_pot,347,recall phishing,0.5417867435158501
+42,0.05,TT-indomain,scamwarners,42,recall phishing,0.7380952380952381
+42,0.1,Baseline,ietf,350,FPR,0.002857142857142857
+42,0.1,Baseline,phishing_pot,347,recall phishing,0.515850144092219
+42,0.1,Baseline,scamwarners,42,recall phishing,0.6190476190476191
+42,0.1,TT-scraped,ietf,350,FPR,0.008571428571428572
+42,0.1,TT-scraped,phishing_pot,347,recall phishing,0.6368876080691642
+42,0.1,TT-scraped,scamwarners,42,recall phishing,0.7857142857142857
+43,0.01,Baseline,ietf,350,FPR,0.022857142857142857
+43,0.01,Baseline,phishing_pot,347,recall phishing,0.4322766570605187
+43,0.01,Baseline,scamwarners,42,recall phishing,0.8333333333333334
+43,0.01,TT-scraped,ietf,350,FPR,0.02
+43,0.01,TT-scraped,phishing_pot,347,recall phishing,0.40634005763688763
+43,0.01,TT-scraped,scamwarners,42,recall phishing,0.7619047619047619
+43,0.02,Baseline,ietf,350,FPR,0.005714285714285714
+43,0.02,Baseline,phishing_pot,347,recall phishing,0.42363112391930835
+43,0.02,Baseline,scamwarners,42,recall phishing,0.6666666666666666
+43,0.02,TT-scraped,ietf,350,FPR,0.008571428571428572
+43,0.02,TT-scraped,phishing_pot,347,recall phishing,0.515850144092219
+43,0.02,TT-scraped,scamwarners,42,recall phishing,0.7619047619047619
+43,0.05,Baseline,ietf,350,FPR,0.008571428571428572
+43,0.05,Baseline,phishing_pot,347,recall phishing,0.49855907780979825
+43,0.05,Baseline,scamwarners,42,recall phishing,0.5952380952380952
+43,0.05,TT-scraped,ietf,350,FPR,0.008571428571428572
+43,0.05,TT-scraped,phishing_pot,347,recall phishing,0.6685878962536023
+43,0.05,TT-scraped,scamwarners,42,recall phishing,0.7380952380952381
+43,0.05,TT-indomain,ietf,350,FPR,0.008571428571428572
+43,0.05,TT-indomain,phishing_pot,347,recall phishing,0.5878962536023055
+43,0.05,TT-indomain,scamwarners,42,recall phishing,0.7380952380952381
+43,0.1,Baseline,ietf,350,FPR,0.002857142857142857
+43,0.1,Baseline,phishing_pot,347,recall phishing,0.5273775216138329
+43,0.1,Baseline,scamwarners,42,recall phishing,0.7380952380952381
+43,0.1,TT-scraped,ietf,350,FPR,0.008571428571428572
+43,0.1,TT-scraped,phishing_pot,347,recall phishing,0.6397694524495677
+43,0.1,TT-scraped,scamwarners,42,recall phishing,0.8095238095238095
+44,0.01,Baseline,ietf,350,FPR,0.005714285714285714
+44,0.01,Baseline,phishing_pot,347,recall phishing,0.553314121037464
+44,0.01,Baseline,scamwarners,42,recall phishing,0.6666666666666666
+44,0.01,TT-scraped,ietf,350,FPR,0.011428571428571429
+44,0.01,TT-scraped,phishing_pot,347,recall phishing,0.7838616714697406
+44,0.01,TT-scraped,scamwarners,42,recall phishing,0.7619047619047619
+44,0.02,Baseline,ietf,350,FPR,0.0
+44,0.02,Baseline,phishing_pot,347,recall phishing,0.4755043227665706
+44,0.02,Baseline,scamwarners,42,recall phishing,0.6666666666666666
+44,0.02,TT-scraped,ietf,350,FPR,0.008571428571428572
+44,0.02,TT-scraped,phishing_pot,347,recall phishing,0.69164265129683
+44,0.02,TT-scraped,scamwarners,42,recall phishing,0.7380952380952381
+44,0.05,Baseline,ietf,350,FPR,0.002857142857142857
+44,0.05,Baseline,phishing_pot,347,recall phishing,0.6051873198847262
+44,0.05,Baseline,scamwarners,42,recall phishing,0.8333333333333334
+44,0.05,TT-scraped,ietf,350,FPR,0.008571428571428572
+44,0.05,TT-scraped,phishing_pot,347,recall phishing,0.7550432276657061
+44,0.05,TT-scraped,scamwarners,42,recall phishing,0.9047619047619048
+44,0.05,TT-indomain,ietf,350,FPR,0.008571428571428572
+44,0.05,TT-indomain,phishing_pot,347,recall phishing,0.6974063400576369
+44,0.05,TT-indomain,scamwarners,42,recall phishing,0.8809523809523809
+44,0.1,Baseline,ietf,350,FPR,0.002857142857142857
+44,0.1,Baseline,phishing_pot,347,recall phishing,0.5590778097982709
+44,0.1,Baseline,scamwarners,42,recall phishing,0.7142857142857143
+44,0.1,TT-scraped,ietf,350,FPR,0.002857142857142857
+44,0.1,TT-scraped,phishing_pot,347,recall phishing,0.6743515850144092
+44,0.1,TT-scraped,scamwarners,42,recall phishing,0.8095238095238095
+42,1.0,Supervised 100%,ietf,350,FPR,0.002857142857142857
+42,1.0,Supervised 100%,phishing_pot,347,recall phishing,0.5504322766570605
+42,1.0,Supervised 100%,scamwarners,42,recall phishing,0.7380952380952381
+43,1.0,Supervised 100%,ietf,350,FPR,0.002857142857142857
+43,1.0,Supervised 100%,phishing_pot,347,recall phishing,0.6195965417867435
+43,1.0,Supervised 100%,scamwarners,42,recall phishing,0.7380952380952381
+44,1.0,Supervised 100%,ietf,350,FPR,0.002857142857142857
+44,1.0,Supervised 100%,phishing_pot,347,recall phishing,0.6023054755043228
+44,1.0,Supervised 100%,scamwarners,42,recall phishing,0.7380952380952381

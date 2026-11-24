@@ -1,0 +1,62 @@
+{
+  "berlabel": 7665,
+  "per_label": {
+    "Legitimate": 4599,
+    "Phishing": 3066
+  },
+  "median_kata": {
+    "Legitimate": 170.0,
+    "Phishing": 248.0
+  },
+  "unlabeled": {
+    "ietf": 1789,
+    "phishing_pot": 1605,
+    "scamwarners": 184
+  },
+  "top_words": {
+    "Legitimate": [
+      "submission",
+      "com",
+      "enron",
+      "http",
+      "edu",
+      "ect",
+      "message",
+      "added",
+      "sender",
+      "new",
+      "notes",
+      "subject",
+      "www",
+      "list",
+      "org",
+      "usd",
+      "virus",
+      "total",
+      "one",
+      "time"
+    ],
+    "Phishing": [
+      "com",
+      "hotmail",
+      "aol",
+      "account",
+      "net",
+      "yahoo",
+      "org",
+      "email",
+      "money",
+      "mil",
+      "bank",
+      "mail",
+      "monkey",
+      "jose",
+      "his",
+      "security",
+      "information",
+      "transfer",
+      "transaction",
+      "contact"
+    ]
+  }
+}

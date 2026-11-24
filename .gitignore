@@ -1,0 +1,54 @@
+# ==========================================================
+# .gitignore - Deteksi Email Phishing dengan Tri-Training
+# Natzwa Novena Rantung (36230026)
+# ==========================================================
+
+# ---------- File besar (melebihi batas GitHub 100 MB) ----------
+# Bobot model hasil pelatihan NB06 dan NB07 (sekitar 24 GB)
+checkpoints/
+
+# Model RoBERTa untuk aplikasi (model.safetensors sekitar 476 MB).
+# Simpan di Google Drive / Hugging Face, lalu tulis tautannya di README.
+deployment/model/
+
+# Cache hasil antara notebook (dibuat ulang otomatis saat notebook dijalankan)
+results/**/*.pkl
+results/_*
+
+# ---------- Data ----------
+# Data Zenodo dan email hasil scraping tidak diunggah ulang.
+# Data dapat dibuat kembali dengan menjalankan NB01 dan NB02.
+data/
+
+# ---------- Dokumen non-kode ----------
+# Naskah skripsi dan PDF jurnal referensi
+tulisan/
+jurnal/
+*.docx
+*.pdf
+~$*
+
+# ---------- Arsip lokal ----------
+# Salinan lama aplikasi, versi Flask, gambar tangkapan, berkas sementara
+_arsip_lokal/
+
+# ---------- Python dan Jupyter ----------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+
+# ---------- Lingkungan virtual dan rahasia ----------
+.venv/
+venv/
+env/
+.env
+.streamlit/secrets.toml
+
+# ---------- Sistem operasi dan editor ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

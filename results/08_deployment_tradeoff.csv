@@ -1,0 +1,4 @@
+model,device,parameter (juta),ukuran FP32 (MB),latency (ms/email),throughput (email/detik),Test F1-macro,selisih F1 vs terbaik (poin),parameter vs BERT,kecepatan vs BERT (×),F1 vs BERT
+bert,cuda,109.48,417.65,10.0,309.22,0.9559,-1.9141,1.0,1.0,1.0
+distilbert,cuda,66.96,255.41,5.29,585.41,0.9687,-0.6289,0.6116,1.8904,1.0134
+roberta,cuda,124.65,475.49,8.59,311.96,0.975,0.0,1.1386,1.1641,1.02

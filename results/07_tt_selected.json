@@ -1,0 +1,16 @@
+{
+  "max_pseudo": null,
+  "tt_run": {
+    "mode": "zhou_li",
+    "init": "baseline",
+    "max_iters": 5,
+    "conf_threshold": 0.0,
+    "balance_pseudo": true,
+    "max_pseudo": null,
+    "patience": 2,
+    "min_change": 0.01,
+    "fixed_seed": true
+  },
+  "search_enabled": false,
+  "rule": "Val F1 komite tertinggi; selisih ≤ 0.005 → nilai lebih kecil"
+}

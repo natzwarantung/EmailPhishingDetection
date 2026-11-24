@@ -1,0 +1,142 @@
+[
+ {
+  "text": "Your wallet will be suspended\n\nDear customer,\n\nDue to new security regulations, all wallets must be verified before the end of the week. Unverified wallets will be suspended and the funds frozen. Verify now by entering your 12-word recovery phrase at http://wallet-verification.example\n\nSupport Team",
+  "label": 1,
+  "scenario": "Verifikasi dompet kripto",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 1
+ },
+ {
+  "text": "Action needed before payday: update your direct deposit\n\nHello,\n\nPayroll is moving to a new system this month. All employees must confirm their bank account details before Friday or the next salary payment will be delayed. Please complete the short form at http://payroll-update-portal.example/form with your account number and online banking login.\n\nThank you,\nHuman Resources",
+  "label": 1,
+  "scenario": "Pembaruan rekening gaji",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 2
+ },
+ {
+  "text": "Mailbox storage almost full\n\nDear user,\n\nYour mailbox has reached 98% of its storage limit. New messages will be rejected after today. To avoid losing incoming mail, increase your storage for free by signing in below:\nhttp://mail-storage-upgrade.example/login\n\nIT Service Desk",
+  "label": 1,
+  "scenario": "Kotak surat penuh",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 3
+ },
+ {
+  "text": "Security alert: new sign-in from unknown device\n\nWe noticed a new sign-in to your account from a Windows device in Bucharest, Romania. If this was not you, your account may be compromised. Secure your account immediately by confirming your password here: http://account-secure-check.example/verify\n\nIf you ignore this message, your account will be locked within 12 hours.\n\nAccount Protection Team",
+  "label": 1,
+  "scenario": "Peringatan login perangkat baru",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 4
+ },
+ {
+  "text": "Review request: fix date parsing in report module\n\nHi Sam,\n\nCould you review my pull request #212 when you have time? It fixes the date parsing bug in the monthly report module and adds three unit tests. All checks are passing.\n\nThanks,\nLina",
+  "label": 0,
+  "scenario": "Permintaan review kode",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 5
+ },
+ {
+  "text": "You are eligible for a tax refund\n\nDear taxpayer,\n\nAfter the annual calculation of your fiscal activity, we have determined that you are eligible to receive a tax refund of $428.50. To receive the refund, please submit the refund form with your card number, expiry date, and security code within 3 days:\nhttp://refund-claim-office.example\n\nRefund Department",
+  "label": 1,
+  "scenario": "Pengembalian pajak",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 6
+ },
+ {
+  "text": "Lecture notes for week 9 uploaded\n\nDear students,\n\nThe slides and notes for week 9 on decision trees are now available on the course page. Please read section 4 before Thursday's class. The second assignment is due on November 28, and late submissions will lose 10% per day.\n\nBest regards,\nDr. Hartono",
+  "label": 0,
+  "scenario": "Pengumuman perkuliahan",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 7
+ },
+ {
+  "text": "Your parcel is waiting: customs fee unpaid\n\nYour parcel is being held at our depot because the customs fee of $2.95 has not been paid. Pay within 24 hours or the parcel will be returned to the sender.\n\nPay now: http://parcel-customs-pay.example\n\nTracking number: PX99381022",
+  "label": 1,
+  "scenario": "Biaya bea cukai paket",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 8
+ },
+ {
+  "text": "Comments on chapter 3\n\nDear Natasha,\n\nI have read your chapter 3. The research design is clear, but please explain why you chose the 10% label portion and add the hardware specification table. Let's discuss the remaining points during our meeting on Tuesday at 10 am.\n\nBest regards,\nYour supervisor",
+  "label": 0,
+  "scenario": "Masukan dosen pembimbing",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 9
+ },
+ {
+  "text": "Remote data entry job - $45 per hour\n\nHello,\n\nWe found your profile online and would like to offer you a remote data entry position with flexible hours and pay of $45 per hour. No interview is required. To start this week, reply with a copy of your ID card, your home address, and your bank account details so we can set up your first payment.\n\nBest regards,\nRecruitment Team",
+  "label": 1,
+  "scenario": "Lowongan kerja palsu",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 10
+ },
+ {
+  "text": "Your Northfield Bank account has been temporarily locked\n\nDear valued customer,\n\nWe detected unusual activity on your account and have temporarily limited access to protect you. To restore full access, please verify your identity by entering your card number, PIN, and date of birth at http://northfield-verify.example\n\nNorthfield Bank Security",
+  "label": 1,
+  "scenario": "Akun bank dikunci",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 11
+ },
+ {
+  "text": "Community garden newsletter - November\n\nHello neighbors,\n\nThank you to everyone who joined the harvest day last Saturday. We collected over 60 kilograms of vegetables for the local food bank. This month we will start preparing the beds for the dry season, and new volunteers are always welcome on Sunday mornings.\n\nSee you in the garden,\nThe Garden Committee",
+  "label": 0,
+  "scenario": "Buletin komunitas",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 12
+ },
+ {
+  "text": "Updated bank details for invoice payment\n\nGood morning,\n\nPlease note that our company has changed banks. Kindly pay the attached outstanding invoice of $18,750 to our new account below instead of the old one. This is urgent because the old account will be closed tomorrow.\n\nAccount name: Marlow Supplies Ltd\nAccount number: 4410029381\n\nPlease reply with the payment confirmation.\n\nRegards,\nAccounts Receivable",
+  "label": 1,
+  "scenario": "Perubahan rekening pemasok",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 13
+ },
+ {
+  "text": "Dinner on Saturday?\n\nHey,\n\nAre you free on Saturday evening? A few of us are going to try the new noodle place near the park around 7. Let me know if you want to join so I can book a table.\n\nCheers,\nRina",
+  "label": 0,
+  "scenario": "Ajakan makan malam teman",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 14
+ },
+ {
+  "text": "Call for papers: Regional Data Science Conference\n\nDear colleagues,\n\nWe invite submissions to the Regional Data Science Conference, which will be held on March 18 and 19. Topics include machine learning, natural language processing, and data ethics. Full papers of up to eight pages are due on January 20, and notifications will be sent by February 25.\n\nOrganizing Committee",
+  "label": 0,
+  "scenario": "Undangan menulis makalah konferensi",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 15
+ },
+ {
+  "text": "Class 4B field trip next Friday\n\nDear parents,\n\nClass 4B will visit the science museum next Friday. Students should arrive at school by 7:30 am and bring a packed lunch and a water bottle. Please return the signed permission slip by Wednesday.\n\nThank you,\nMrs. Sari",
+  "label": 0,
+  "scenario": "Kegiatan sekolah",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 16
+ },
+ {
+  "text": "Lunch to celebrate the launch\n\nHi team,\n\nThe new dashboard went live this morning without any issues. Thank you all for the hard work over the last two months. Lunch is on me this Friday at noon in the cafeteria.\n\nBest,\nYusuf",
+  "label": 0,
+  "scenario": "Makan siang tim",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 17
+ },
+ {
+  "text": "Library reminder: book due in 3 days\n\nDear member,\n\nThis is a friendly reminder that the following item is due on November 21:\n\nIntroduction to Information Retrieval\n\nYou can renew it once at the front desk or from your library account. Thank you for using the library.\n\nCity Library",
+  "label": 0,
+  "scenario": "Pengingat perpustakaan",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 18
+ },
+ {
+  "text": "Team sync moved to 3 pm\n\nHi everyone,\n\nToday's team sync is moved from 1 pm to 3 pm because the meeting room is being used for interviews. The agenda stays the same: sprint progress, blockers, and next week's demo. See you there.\n\nNadia",
+  "label": 0,
+  "scenario": "Perubahan jadwal rapat",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 19
+ },
+ {
+  "text": "You have 1 new voicemail (0:43)\n\nCaller: +1 (202) 555-0147\nDuration: 0:43\nReceived: today 9:12 AM\n\nTo listen to your message, open the secure voicemail portal and sign in with your email credentials:\nhttp://voicemail-center.example/play\n\nVoice Messaging System",
+  "label": 1,
+  "scenario": "Pesan suara baru",
+  "source": "Email baru buatan penulis (bukan dari dataset)",
+  "id": 20
+ }
+]

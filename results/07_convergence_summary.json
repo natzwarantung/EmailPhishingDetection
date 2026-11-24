@@ -1,0 +1,7 @@
+{
+  "peak_iter": 1,
+  "early_stop_iter": 1,
+  "early_stop_selected": 1,
+  "max_iters": 5,
+  "gain_after_max_iters": null
+}

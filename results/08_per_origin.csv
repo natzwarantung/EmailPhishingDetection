@@ -1,0 +1,21 @@
+setting,asal,kelas,n,metrik,nilai
+Baseline,Enron,Legitimate,241,FPR,0.012448132780082987
+Baseline,Nazario_5,Phishing,230,recall phishing,0.9565217391304348
+Baseline,Nazario_5+Nigerian_5,Legitimate,224,FPR,0.004464285714285714
+Baseline,Nigerian_5,Phishing,230,recall phishing,0.9652173913043478
+Baseline,Nigerian_5,Legitimate,225,FPR,0.013333333333333334
+TT-scraped,Enron,Legitimate,241,FPR,0.012448132780082987
+TT-scraped,Nazario_5,Phishing,230,recall phishing,0.9521739130434783
+TT-scraped,Nazario_5+Nigerian_5,Legitimate,224,FPR,0.0
+TT-scraped,Nigerian_5,Phishing,230,recall phishing,0.9565217391304348
+TT-scraped,Nigerian_5,Legitimate,225,FPR,0.013333333333333334
+TT-indomain,Enron,Legitimate,241,FPR,0.016597510373443983
+TT-indomain,Nazario_5,Phishing,230,recall phishing,0.9652173913043478
+TT-indomain,Nazario_5+Nigerian_5,Legitimate,224,FPR,0.004464285714285714
+TT-indomain,Nigerian_5,Phishing,230,recall phishing,0.9782608695652174
+TT-indomain,Nigerian_5,Legitimate,225,FPR,0.013333333333333334
+Supervised 100%,Enron,Legitimate,241,FPR,0.004149377593360996
+Supervised 100%,Nazario_5,Phishing,230,recall phishing,0.9956521739130435
+Supervised 100%,Nazario_5+Nigerian_5,Legitimate,224,FPR,0.0
+Supervised 100%,Nigerian_5,Phishing,230,recall phishing,0.9869565217391304
+Supervised 100%,Nigerian_5,Legitimate,225,FPR,0.0

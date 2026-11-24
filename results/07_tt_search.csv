@@ -1,0 +1,5 @@
+max_pseudo,Val F1 komite it-0,Val F1 komite terbaik,iterasi terpilih,iterasi dijalankan,berhenti,rata-rata |L_i| (semua iterasi),menit,dipilih
+250,0.981813182993193,0.981813182993193,0,2,early stopping (Val F1 komite tidak naik 2×),249.0,6.33478543361028,True
+500,0.981813182993193,0.981813182993193,0,2,early stopping (Val F1 komite tidak naik 2×),499.0,7.283848543961843,False
+1000,0.981813182993193,0.981813182993193,0,2,early stopping (Val F1 komite tidak naik 2×),999.0,10.509676210085551,False
+semua,0.981813182993193,0.981813182993193,0,2,early stopping (Val F1 komite tidak naik 2×),1810.0,15.593550809224446,False

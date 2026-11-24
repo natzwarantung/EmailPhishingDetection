@@ -1,0 +1,19 @@
+{
+  "model": "roberta",
+  "pretrained": "roberta-base",
+  "setting": "TT-scraped",
+  "fraction": 0.1,
+  "seed": 44,
+  "val_f1": 0.9891287921719748,
+  "test_acc": 0.9860869565217392,
+  "test_f1": 0.9855484065547402,
+  "test_f1_phishing": 0.9827586206896551,
+  "test_auc": 0.9981600504095778,
+  "ext_f1": 0.8859467325160949,
+  "max_length": 256,
+  "preprocessing": "clean_text() di 00_config_and_utils.ipynb",
+  "labels": {
+    "0": "Legitimate",
+    "1": "Phishing"
+  }
+}

@@ -1,0 +1,4 @@
+model,device,parameter (juta),ukuran FP32 (MB),latency (ms/email),throughput (email/detik)
+bert,cuda,109.48,417.65,10.0,309.22
+distilbert,cuda,66.96,255.41,5.29,585.41
+roberta,cuda,124.65,475.49,8.59,311.96

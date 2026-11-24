@@ -1,0 +1,105 @@
+{
+  "baris_awal_file_utama": 9396,
+  "dibuang_kosong_pendek": 3,
+  "overlap_antar_file": 1494,
+  "konflik_label": 0,
+  "dibuang_duplikat": 1657,
+  "batas_nigerian": {
+    "phishing_nazario": 1533,
+    "phishing_nigerian_awal": 3208,
+    "phishing_nigerian_dipakai": 1533
+  },
+  "enron": {
+    "ham_tersedia": 15791,
+    "ham_unik_tidak_overlap": 15378,
+    "kuota": 1604,
+    "diambil": 1604
+  },
+  "final": 7665,
+  "final_per_label": {
+    "Legitimate": 4599,
+    "Phishing": 3066
+  },
+  "source": {
+    "doi": "10.5281/zenodo.8339691",
+    "files": {
+      "Nazario_5.csv": "45db8330ea4aabbf72f5199949ae03e5",
+      "Nigerian_5.csv": "edfbbb89c40e7447f47867bcc82e72f9",
+      "Enron.csv": "10489e0fdcc8af6fe62135c689367d40"
+    },
+    "license": "CC BY 4.0",
+    "enron_ham": true,
+    "lowercase": true,
+    "shortcut_tokens": [
+      "jose",
+      "nazario",
+      "monkey.org",
+      "monkey",
+      "enron",
+      "enronxgate",
+      "ect",
+      "hou",
+      "hpl",
+      "kaminski",
+      "vkamins",
+      "vince",
+      "houston",
+      "louise",
+      "kitchen",
+      "westdesk",
+      "hourahead",
+      "ena",
+      "ees",
+      "epmi",
+      "eol"
+    ]
+  },
+  "format_check": {
+    "% huruf besar": {
+      "Enron | Legitimate": 0.0,
+      "Nazario_5 | Legitimate": 8.39,
+      "Nazario_5 | Phishing": 10.27,
+      "Nigerian_5 | Legitimate": 8.39,
+      "Nigerian_5 | Phishing": 15.98
+    },
+    "spasi sebelum , . (per 100 kata)": {
+      "Enron | Legitimate": 8.35,
+      "Nazario_5 | Legitimate": 0.18,
+      "Nazario_5 | Phishing": 0.38,
+      "Nigerian_5 | Legitimate": 0.2,
+      "Nigerian_5 | Phishing": 0.22
+    }
+  },
+  "splits": [
+    {
+      "Split": "Train",
+      "Jumlah": 5364,
+      "Legitimate": 3218,
+      "Phishing": 2146,
+      "% Phishing": "40.0%"
+    },
+    {
+      "Split": "Validation",
+      "Jumlah": 1151,
+      "Legitimate": 691,
+      "Phishing": 460,
+      "% Phishing": "40.0%"
+    },
+    {
+      "Split": "Test",
+      "Jumlah": 1150,
+      "Legitimate": 690,
+      "Phishing": 460,
+      "% Phishing": "40.0%"
+    }
+  ],
+  "smoke": false,
+  "near_dup": {
+    "threshold": 0.85,
+    "n_groups": 6931,
+    "groups_ge2": 424,
+    "emails_in_groups_ge2": 1158,
+    "largest_group": 57
+  },
+  "created": "2026-11-04T18:26:48"
+}

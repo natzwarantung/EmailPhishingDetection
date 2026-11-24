@@ -1,0 +1,144 @@
+EMAIL UJI BARU UNTUK PROTOTIPE
+Sepuluh email ini ditulis baru oleh penulis, tidak diambil dari dataset mana pun (Zenodo, ScamWarners, Phishing Pot, IETF).
+Kemiripan tertinggi dengan 50.406 email di seluruh dataset hanya 0,41 (TF-IDF cosine), jauh di bawah batas email hampir sama 0,85.
+Nama orang, organisasi, dan alamat web bersifat fiktif.
+Cara pakai: salin satu email (mulai dari baris subjek) ke kotak email di aplikasi, lalu tekan Analisis Email.
+
+======================================================================
+EMAIL 1  |  Label sebenarnya: Phishing  |  Skenario: Langganan streaming gagal dibayar
+Hasil model saat diuji: Phishing 99,93% (benar)
+----------------------------------------------------------------------
+Payment failed - your subscription will be cancelled
+
+Hi,
+
+We could not process the payment for your monthly plan because your card was declined. Your subscription and watch history will be removed in 24 hours.
+
+To keep watching without interruption, update your card details here:
+http://stream-billing-update.example/account
+
+The Billing Team
+
+======================================================================
+EMAIL 2  |  Label sebenarnya: Phishing  |  Skenario: Konfirmasi pesanan palsu dengan nomor telepon
+Hasil model saat diuji: Phishing 99,93% (benar)
+----------------------------------------------------------------------
+Order confirmation: Laptop Pro 16 - $1,899.00
+
+Thank you for your purchase. Your order will be shipped today to the address on file.
+
+If you did not place this order, call our fraud department immediately at +1 (888) 555-0199 to cancel it and receive a full refund. Have your card number and online banking details ready so our agent can verify your identity.
+
+Order Support
+
+======================================================================
+EMAIL 3  |  Label sebenarnya: Phishing  |  Skenario: Kata sandi kedaluwarsa
+Hasil model saat diuji: Phishing 99,94% (benar)
+----------------------------------------------------------------------
+Your password expires today
+
+Dear staff member,
+
+Your network password will expire at 5:00 PM today. To keep access to email and shared drives, you must validate your current password before it expires.
+
+Keep my current password: http://staff-password-portal.example/keep
+
+Failure to do so will lock your account.
+
+IT Helpdesk
+
+======================================================================
+EMAIL 4  |  Label sebenarnya: Phishing  |  Skenario: Beasiswa dengan biaya administrasi
+Hasil model saat diuji: Phishing 99,91% (benar)
+----------------------------------------------------------------------
+Congratulations: you have been selected for a full scholarship
+
+Dear student,
+
+You have been selected to receive the International Excellence Scholarship worth $25,000. To secure your place, pay the processing fee of $150 within 48 hours and send a copy of your passport and bank statement to this email.
+
+Places are limited, so act now.
+
+Scholarship Committee
+
+======================================================================
+EMAIL 5  |  Label sebenarnya: Phishing  |  Skenario: Pengembalian dana belanja daring
+Hasil model saat diuji: Phishing 99,93% (benar)
+----------------------------------------------------------------------
+Refund approved for your recent order
+
+Dear customer,
+
+A refund of $86.40 has been approved for your order. To receive the money in your account, sign in and confirm your payment method within 2 days:
+http://shop-refund-center.example/claim
+
+Refunds that are not confirmed will be cancelled.
+
+Customer Care
+
+======================================================================
+EMAIL 6  |  Label sebenarnya: Legitimate  |  Skenario: Konfirmasi peminjaman ruang rapat
+Hasil model saat diuji: Legitimate 99,07% (benar)
+----------------------------------------------------------------------
+Room booking confirmed: Room 204, Wednesday 2-4 pm
+
+Hi Anna,
+
+Your booking for Room 204 on Wednesday from 2 to 4 pm is confirmed. The room has a projector and seats twelve people. If your plans change, please cancel the booking in the shared calendar so others can use the room.
+
+Thanks,
+Facilities Office
+
+======================================================================
+EMAIL 7  |  Label sebenarnya: Legitimate  |  Skenario: Ucapan terima kasih setelah wawancara
+Hasil model saat diuji: Legitimate 99,63% (benar)
+----------------------------------------------------------------------
+Thank you for meeting with me
+
+Dear Ms. Carter,
+
+Thank you for taking the time to speak with me yesterday about the data analyst position. I enjoyed learning about the team's work on customer forecasting, and the conversation made me even more interested in the role.
+
+Please let me know if you need any further information from me.
+
+Best regards,
+Kevin Lee
+
+======================================================================
+EMAIL 8  |  Label sebenarnya: Legitimate  |  Skenario: Permintaan data untuk laporan
+Hasil model saat diuji: Legitimate 99,85% (benar)
+----------------------------------------------------------------------
+Data for the quarterly report
+
+Hi Rina,
+
+Could you send me the cleaned sales figures for July to September when you have a moment? I only need the totals per region, not the individual transactions. I am putting together the charts for the quarterly report and would like to finish them by Thursday.
+
+Thanks a lot,
+Tom
+
+======================================================================
+EMAIL 9  |  Label sebenarnya: Legitimate  |  Skenario: Catatan rapat proyek
+Hasil model saat diuji: Legitimate 99,87% (benar)
+----------------------------------------------------------------------
+Notes from today's project meeting
+
+Hi everyone,
+
+Here are the main points from today's meeting. We agreed to move the user testing to next week, Lisa will update the survey questions, and Mark will check whether the new dashboard loads correctly on mobile. The next meeting is on Tuesday at 10 am.
+
+Cheers,
+Paul
+
+======================================================================
+EMAIL 10  |  Label sebenarnya: Legitimate  |  Skenario: Undangan ulang tahun keluarga
+Hasil model saat diuji: Legitimate 99,64% (benar)
+----------------------------------------------------------------------
+Grandma's 80th birthday on Sunday
+
+Hi all,
+
+Just a reminder that we are celebrating Grandma's 80th birthday this Sunday at noon at our house. Aunt Sarah is bringing the cake, and we still need someone to bring drinks. Let me know if you can make it so I know how many chairs to set up.
+
+Love,
+Emma
