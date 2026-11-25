@@ -69,12 +69,13 @@ RoBERTa hasil Tri-Training dengan 10% data berlabel (*seed* 44), dipilih otomati
 | `.streamlit/config.toml` | Tema warna dan pengaturan agar aplikasi hanya terbuka di `localhost` |
 | `email_uji_baru.txt` | 10 email uji baru (5 *phishing*, 5 *legitimate*) di luar dataset, untuk pengujian tambahan |
 | `screenshots/` | Tangkapan layar untuk README |
-| `model/` | Model RoBERTa dan *tokenizer* (**tidak ada di repositori**, lihat langkah 1 di bawah) |
+| `model/` | Model RoBERTa dan *tokenizer* (**tidak ada di repositori**, unduh dari Google Drive, lihat langkah 1 di bawah) |
 
 ### Cara menjalankan
 1. **Siapkan model.** File `model.safetensors` berukuran ±476 MB, melebihi batas GitHub 100 MB, sehingga folder `deployment/model/`
-   tidak diunggah. Unduh dari _<tautan Google Drive / Hugging Face>_ lalu letakkan isinya di `deployment/model/`,
-   atau buat ulang dengan menjalankan NB01 sampai NB08.
+   tidak diunggah. Unduh folder `model` dari [Google Drive](https://drive.google.com/drive/folders/13BDgLnz6QW7LoA_ESnFG1khtgZC-n4CH?usp=sharing)
+   (7 file, sekitar 476 MB), lalu letakkan di dalam folder `deployment/` sehingga menjadi `deployment/model/config.json`,
+   `deployment/model/model.safetensors`, dan seterusnya. Model juga dapat dibuat ulang dengan menjalankan NB01 sampai NB08.
 2. **Pasang pustaka** (Python 3.10 atau lebih baru):
    ```bash
    cd deployment
