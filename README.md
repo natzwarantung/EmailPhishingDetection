@@ -1,5 +1,7 @@
-# Skripsi — Email Phishing Detection dengan Semi-Supervised Tri-Training
-BERT · DistilBERT · RoBERTa | data berlabel Zenodo + data unlabeled hasil scraping | prototipe Streamlit
+# Pengembangan Model Deteksi Email Phishing Berbasis Semi-Supervised Learning Menggunakan Tri-Training dan Transformer
+Skripsi Natzwa Novena Rantung (36230026), Program Studi Sains Data, Universitas Bunda Mulia
+
+BERT · DistilBERT · RoBERTa | data berlabel Zenodo + email modern tanpa label hasil scraping | prototipe Streamlit
 
 Seluruh pipeline penelitian ada di notebook (`notebooks/*.ipynb`), dan prototipe aplikasinya ada di `deployment/app.py` (lihat bagian **Prototipe aplikasi web**). Tidak ada paket tersembunyi.
 Konfigurasi dan seluruh fungsi berada di `notebooks/00_config_and_utils.ipynb`, yang otomatis dimuat oleh notebook lain lewat `%run`.
@@ -26,8 +28,8 @@ Folder `data/`, `checkpoints/`, dan `deployment/model/` dibuat otomatis saat not
 | 04 | `04_preprocessing` | CPU (Colab disarankan untuk statistik token) | `results/04_preprocessed.pkl` (termasuk **test eksternal modern**), `results/04_external_manual_check.csv` |
 | 05 | `05_hyperparameter_tuning` | **GPU** | `results/05_tuning.pkl` |
 | 06 | `06_baseline_training` | **GPU** | `checkpoints/baseline/` (baseline per porsi label, batas atas 100%, baseline **tanpa** class weights untuk ablasi) |
-| 07 | `07_tri_training` | **GPU** (terlama, bisa dilanjutkan) | Penentuan `max_pseudo` via validation, kurva konvergensi, Tri-Training utama, Tri-Training tanpa class weights → `checkpoints/tri/`, `results/07_*` |
-| 08 | `08_evaluation` | **GPU** | `results/08_*.csv`: tabel artikel dengan AUC per model, signifikansi, **ablasi 2×2**, sensitivitas `max_pseudo`, **test eksternal modern**, pembanding TF-IDF, trade-off deployment; model terpilih ke `deployment/` |
+| 07 | `07_tri_training` | **GPU** (terlama, bisa dilanjutkan) | Kurva konvergensi, Tri-Training utama dengan aturan Zhou & Li, Tri-Training tanpa class weights → `checkpoints/tri/`, `results/07_*` |
+| 08 | `08_evaluation` | **GPU** | `results/08_*.csv`: tabel artikel dengan AUC per model, signifikansi, **ablasi 2×2**, **test eksternal modern**, pembanding TF-IDF, trade-off deployment; model terpilih ke `deployment/` |
 
 ## Prototipe aplikasi web (Streamlit)
 
@@ -88,9 +90,9 @@ RoBERTa hasil Tri-Training dengan 10% data berlabel (*seed* 44), dipilih otomati
 Aplikasi tidak membutuhkan GPU maupun internet setelah pustaka terpasang. Pada CPU dua inti, prediksi satu email memerlukan
 sekitar 93 ms dan *word cloud* sekitar 2,4 sampai 3,3 detik. Teks email yang dianalisis tidak disimpan.
 
-### Pengujian
-- **Black box:** 18 dari 18 kasus uji berhasil, termasuk input kosong, input tanpa kata, dan input yang terlalu panjang.
-- **20 email acak** di `samples.json` dan **10 email uji baru** di `email_uji_baru.txt` seluruhnya diprediksi benar.
+### Uji coba
+- **20 email acak** di `samples.json` (10 *phishing*, 10 *legitimate*) seluruhnya diprediksi benar, dengan waktu prediksi rata-rata 93 ms per email pada CPU.
+- **10 email uji baru** di `email_uji_baru.txt` juga seluruhnya diprediksi benar.
 
 > Catatan: model dilatih dengan email berbahasa Inggris dan membaca 256 token pertama. Hasil deteksi adalah alat bantu,
 > bukan satu-satunya dasar keputusan. Email yang meminta kata sandi, data pribadi, atau pembayaran tetap perlu diverifikasi lewat saluran resmi.
@@ -151,7 +153,7 @@ tambahkan ke `SHORTCUT_TOKENS` di NB00 lalu jalankan ulang NB02–NB04.
 ## Pengaturan eksperimen (di `00_config_and_utils.ipynb`, bagian 3)
 `SEEDS`, `LABEL_FRACTIONS`, `POOLS`, `MODEL_NAMES`, `MAX_LENGTH`, `MAX_EPOCHS`, dan dict `TT`
 (mode `agreement`/`zhou_li`, `conf_threshold`, `max_iters`, dll.). Default: `SEEDS = [42, 43, 44]`,
-`LABEL_FRACTIONS = [0.01, 0.02, 0.05, 0.10]` (±50–500 email berlabel), `MAIN_FRACTION = 0.05`.
+`LABEL_FRACTIONS = [0.01, 0.02, 0.05, 0.10]` (53–537 email berlabel), `MAIN_FRACTION = 0.05`.
 
 ### Perubahan versi 2026.11.04 (menjawab "hasil 0,99 terlalu mudah")
 - **Porsi label lebih kecil** (1–10%), supaya ada ruang bagi Tri-Training. Data latih sangat sedikit → epoch ditambah otomatis (`MIN_TRAIN_STEPS`).
@@ -174,7 +176,8 @@ tambahkan ke `SHORTCUT_TOKENS` di NB00 lalu jalankan ulang NB02–NB04.
 Waktu terbatas? Set `SEEDS = [42]` (sekitar sepertiganya, tanpa ± std).
 
 Analisis metodologi (semuanya di dalam NB06–NB08, bisa dimatikan bila waktu GPU terbatas):
-- `TT_SEARCH`: nilai `max_pseudo` yang dicoba (250, 500, 1000, semua). Yang dipakai adalah nilai dengan Val F1 komite terbaik (NB07 bagian 2).
+- `TT_SEARCH`: hanya untuk mode `agreement` dan **nonaktif** pada run final, karena di mode `zhou_li` jumlah pseudo-label ditentukan aturan Zhou & Li.
+  `results/07_tt_search.csv` dan `figures/tri_search_max_pseudo.png` berasal dari percobaan mode lama dan tidak digunakan dalam skripsi.
 - `CONVERGENCE`: satu run 8 iterasi tanpa early stopping untuk menunjukkan kapan Val F1 memuncak (NB07 bagian 3).
 - `ABLATION`: desain 2×2 class weights × Tri-Training (NB06 bagian 2, NB07 bagian 5, NB08 bagian 6).
 
