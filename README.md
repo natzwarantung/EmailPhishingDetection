@@ -43,32 +43,25 @@ RoBERTa hasil Tri-Training dengan 10% data berlabel (*seed* 44), dipilih otomati
 | AUC uji internal | 99,82% |
 | F1-macro uji eksternal (739 email modern) | 88,59% |
 
-![Tampilan utama aplikasi](deployment/screenshots/tampilan_utama.png)
+<img src="deployment/screenshots/tampilan_aplikasi.png" alt="Tampilan aplikasi dan hasil analisis email phishing" width="560">
 
 ### Fitur
 - **Prediksi label** *Phishing* atau *Legitimate* beserta peluang kedua kelas (softmax) dan saran tindakan.
 - **Kata yang paling berpengaruh**, dihitung dengan *Integrated Gradients* (16 langkah) dan ditampilkan sebagai *word cloud*
-  (merah = mendorong ke *phishing*, hijau = mendorong ke *legitimate*) serta grafik batang 8 kata teratas.
-- **8 contoh email** siap pakai (4 *phishing*, 4 *legitimate*) yang ditulis khusus untuk aplikasi, bukan diambil dari dataset.
-- **Email acak**: 20 email dengan label tersembunyi; label sebenarnya dan skenarionya baru muncul setelah analisis.
-- **Teks setelah dibersihkan**: menampilkan teks yang benar-benar dibaca model. Pembersihannya memakai `clean_text`
-  yang sama persis dengan NB00, sehingga prediksi di aplikasi konsisten dengan hasil penelitian.
-- Validasi masukan: email kosong, email tanpa kata, email lebih dari 100.000 karakter, dan peringatan bila email lebih panjang dari 256 token.
-
-| Hasil prediksi email *phishing* | Email acak dengan label sebenarnya |
-|---|---|
-| ![Hasil prediksi phishing](deployment/screenshots/hasil_phishing.png) | ![Email acak](deployment/screenshots/email_acak.png) |
+  (merah = mendorong ke *phishing*, hijau = mendorong ke *legitimate*).
+- Pembersihan teks memakai `clean_text` yang sama persis dengan NB00, sehingga prediksi di aplikasi konsisten dengan hasil penelitian.
+- Validasi masukan: email kosong, email tanpa kata, dan email lebih dari 100.000 karakter.
 
 ### Isi folder `deployment/`
 | Berkas | Isi |
 |---|---|
-| `app.py` | Seluruh kode aplikasi (±280 baris Python): pembersihan teks, prediksi, *Integrated Gradients*, *word cloud*, dan tampilan |
+| `app.py` | Seluruh kode aplikasi (±180 baris Python): pembersihan teks, prediksi, *Integrated Gradients*, *word cloud*, dan tampilan |
 | `deploy.json` | Informasi model terpilih dari NB08 (model, porsi label, *seed*, metrik) |
-| `samples.json` | 20 email untuk fitur Email acak |
+| `samples.json` | 20 email uji coba prototipe (Lampiran 1 skripsi), ditempelkan satu per satu ke aplikasi |
 | `requirements.txt` | Daftar pustaka Python yang dibutuhkan aplikasi |
 | `.streamlit/config.toml` | Tema warna dan pengaturan agar aplikasi hanya terbuka di `localhost` |
+| `screenshots/` | Tangkapan layar aplikasi untuk README |
 | `email_uji_baru.txt` | 10 email uji baru (5 *phishing*, 5 *legitimate*) di luar dataset, untuk pengujian tambahan |
-| `screenshots/` | Tangkapan layar untuk README |
 | `model/` | Model RoBERTa dan *tokenizer* (**tidak ada di repositori**, unduh dari Google Drive, lihat langkah 1 di bawah) |
 
 ### Cara menjalankan
@@ -85,14 +78,14 @@ RoBERTa hasil Tri-Training dengan 10% data berlabel (*seed* 44), dipilih otomati
    ```bash
    streamlit run app.py
    ```
-   Browser akan terbuka di `http://localhost:8501`. Tempel subjek dan isi email (subjek di baris pertama), pilih contoh email,
-   atau tekan **Email acak**, lalu tekan **Analisis Email**. Tekan `Ctrl + C` di terminal untuk menghentikan aplikasi.
+   Browser akan terbuka di `http://localhost:8501`. Tempel subjek dan isi email (subjek di baris pertama),
+   lalu tekan **Analisis Email**. Tekan `Ctrl + C` di terminal untuk menghentikan aplikasi.
 
 Aplikasi tidak membutuhkan GPU maupun internet setelah pustaka terpasang. Pada CPU dua inti, prediksi satu email memerlukan
 sekitar 93 ms dan *word cloud* sekitar 2,4 sampai 3,3 detik. Teks email yang dianalisis tidak disimpan.
 
 ### Uji coba
-- **20 email acak** di `samples.json` (10 *phishing*, 10 *legitimate*) seluruhnya diprediksi benar, dengan waktu prediksi rata-rata 93 ms per email pada CPU.
+- **20 email uji coba** di `samples.json` (10 *phishing*, 10 *legitimate*) seluruhnya diprediksi benar, dengan waktu prediksi rata-rata 93 ms per email pada CPU.
 - **10 email uji baru** di `email_uji_baru.txt` juga seluruhnya diprediksi benar.
 
 > Catatan: model dilatih dengan email berbahasa Inggris dan membaca 256 token pertama. Hasil deteksi adalah alat bantu,
